@@ -9,7 +9,7 @@ const handleCapture = async (req, res, next) => {
       data: {
         filename: result.filename,
         path: result.path,
-        url: `${req.protocol}://${req.get('host')}/media/${result.filename}`
+        url: `${req.protocol}://${req.get('host')}/api/files/${result.filename}`
       },
     })
   } catch(error) {
